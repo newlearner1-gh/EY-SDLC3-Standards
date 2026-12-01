@@ -28,6 +28,22 @@ The framework preserves those boundaries. Proposed controls and future capabilit
 | Contribution and work-item templates | `CONTRIBUTING.md`, `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md` |
 | Pull request quality gates | `.github/workflows/ci.yml` |
 | Dependency update proposals | `.github/dependabot.yml` |
+| Coding and traceability standards | `docs/coding-standards.md`, `docs/requirements-traceability.md` |
+| Release evidence expectations | `docs/release-evidence.md`, `SECURITY.md` |
+
+## Lifecycle coverage
+
+The framework covers:
+
+- Requirements, acceptance criteria, scope, and traceability
+- Architecture and responsibility boundaries
+- Backend and frontend implementation standards
+- Test design and verification evidence
+- Defensive security and privacy guardrails
+- Pull request review, CI quality gates, and dependency updates
+- Release evidence, authorization, rollback, and operational ownership
+
+Formal certification or production readiness is not claimed. The owning team must configure branch protection, approvals, secrets, environments, security features, and operational processes.
 
 ## Adoption
 
